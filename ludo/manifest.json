@@ -1,0 +1,8 @@
+{
+    "id": "ludo",
+    "name": "Ludo",
+    "loadsBackend": false,
+    "entry": "/main.qml",
+    "canHaveMultipleFrontends": false,
+    "supportsScaling": true
+}
